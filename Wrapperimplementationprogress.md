@@ -70,7 +70,7 @@
  * **Jumps**
  * **Kills**
  * **Sovereignty**
-* server
+* **server**
  * **ServerStatus**
 
 # Notes
