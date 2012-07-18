@@ -65,6 +65,6 @@
  * FacWarSystems
  * Jumps
  * Kills
- * Sovreignity
+ * Sovereignty
 * server
  * ServerStatus
