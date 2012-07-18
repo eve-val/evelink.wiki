@@ -71,7 +71,7 @@
  * **Kills**
  * **Sovereignty**
 * server
- * ServerStatus
+ * **ServerStatus**
 
 # Notes
 If you want to use the api tree for other purposes, you can copy a blank version from [[EVEAPITree]].
