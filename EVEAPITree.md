@@ -1,0 +1,27 @@
+* account
+ * AccountStatus
+ * Characters
+* char
+ * AccountBalance
+ * AssetList
+ * CalendarEventAttendees
+ * CharacterSheet
+ * ContactList
+ * ContactNotifications
+ * FacWarStats
+ * IndustryJobs
+ * KillLog
+ * MailingLists
+ * MailBodies
+ * MailMessages
+ * MarketOrders
+ * Medals
+ * NotificationTexts
+ * Notifications
+ * Standings
+ * Research
+ * SkillInTraining
+ * SkillQueue
+ * UpcomingCalendarEvents
+ * WalletJournal
+ * WalletTransactions
