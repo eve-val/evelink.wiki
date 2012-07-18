@@ -9,7 +9,7 @@ These should be kept to a minimum - consult with others before adding a method t
 Wrapper Access Functions
 ------------------------
 
-One class per [top-level category](http://wiki.eveonline.com/en/wiki/EVE_API_Functions). One method per API path. The exception to this is that reasonable helper methods are okay - for instance, single-item helpers for normally multi-item calls.
+One file and one class per [top-level category](http://wiki.eveonline.com/en/wiki/EVE_API_Functions). One method per API path. The exception to this is that reasonable helper methods are okay - for instance, single-item helpers for normally multi-item calls.
 
 Method return values should consist of basic Python types only (`str`, `int`, `dict`, etc.). Nesting is okay. Aim for the most useful return format possible.
 
