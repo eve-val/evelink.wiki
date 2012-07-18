@@ -1,3 +1,7 @@
+**Bolded** items have been implemented.
+
+# API Calls to Wrap
+
 * account
  * AccountStatus
  * Characters
@@ -69,4 +73,5 @@
 * server
  * ServerStatus
 
-(If you want to use the api tree for other purposes, you can copy a blank version from [[EVEAPITree]].)
+# Notes
+If you want to use the api tree for other purposes, you can copy a blank version from [[EVEAPITree]].
