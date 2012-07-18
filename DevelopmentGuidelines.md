@@ -9,7 +9,7 @@ These should be kept to a minimum - consult with others before adding a method t
 Wrapper Access Functions
 ------------------------
 
-One file and one class per [top-level category](http://wiki.eveonline.com/en/wiki/EVE_API_Functions). In general, the file should be of the format `evelink/category.py` and the class should be `Category`.
+One file and one class per top-level segment of the API path. In general, the file corresponding to `/foo/*.xml.asp` should be of the format `evelink/foo.py` and the class should be `Foo`.
 
 One method per API path. The exception to this is that reasonable helper methods are okay - for instance, single-item helpers for normally multi-item calls.
 
