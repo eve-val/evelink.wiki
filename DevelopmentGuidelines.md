@@ -30,3 +30,5 @@ Tests
 Pull requests are likely to be denied if they don't have test coverage. EVELink uses standard `unittest` tests, which are located in the top-level `tests` directory.
 
 Tests for `evelink/foo.py` should be in `tests/test_foo.py` and so on.
+
+EVELink uses [`mock`](http://www.voidspace.org.uk/python/mock/) for mocking.
