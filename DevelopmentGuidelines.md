@@ -24,6 +24,12 @@ corps = {123:{'id':123, 'name':'Foobar Corp', 'members':10}} # best - all info i
 
 Try to keep the names of `dict` keys that refer to identical things consistent with other EVELink results. For instance, EVELink always uses the key `'ticker'` to refer to what the EVE API calls a corporation `shortName`.
 
+### @auto_api
+
+The `@auto_api` decorator is a time-saving decorator that provides an automatic, no-credentials API() instance as the value of the `api` keyword argument if it's not explicitly set by the caller. This can be handy when using wrapper calls that don't require auth.
+
+However, this decorator should only be applied to methods that can actually be useful without credentials - if the API call *requires* an api key in order to return any useful results, don't use `@auto_api`.
+
 Tests
 -----
 
