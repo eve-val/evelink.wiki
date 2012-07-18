@@ -19,4 +19,4 @@ corps = {123:{'name':'Foobar Corp', 'members':10}}           # better - but id n
 corps = {123:{'id':123, 'name':'Foobar Corp', 'members':10}} # best - all info is available even via .values()
 ```
 
-Try to key the names of `dict` keys that refer to identical things consistent with other EVELink results. For instance, EVELink always uses the key `'ticker'` to refer to what the EVE API calls a corporation `shortName`.
+Try to keep the names of `dict` keys that refer to identical things consistent with other EVELink results. For instance, EVELink always uses the key `'ticker'` to refer to what the EVE API calls a corporation `shortName`.
