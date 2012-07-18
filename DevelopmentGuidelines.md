@@ -5,6 +5,7 @@ Raw Access Methods
 
 These should be kept to a minimum - consult with others before adding a method to `evelink.api`.
 
+Results from `API.get` are in the form of [`ElementTree.Element`](http://docs.python.org/library/xml.etree.elementtree.html#xml.etree.ElementTree.Element) objects.
 
 Wrapper Access Functions
 ------------------------
