@@ -1,0 +1,72 @@
+* account
+ * AccountStatus
+ * Characters
+* char
+ * **AccountBalance**
+ * AssetList
+ * CalendarEventAttendees
+ * CharacterSheet
+ * ContactList
+ * ContactNotifications
+ * FacWarStats
+ * IndustryJobs
+ * KillLog
+ * MailingLists
+ * MailBodies
+ * MailMessages
+ * MarketOrders
+ * Medals
+ * NotificationTexts
+ * Notifications
+ * Standings
+ * Research
+ * SkillInTraining
+ * SkillQueue
+ * UpcomingCalendarEvents
+ * WalletJournal
+ * WalletTransactions
+* corp
+ * AccountBalance
+ * AssetList
+ * ContactList
+ * ContainerLog
+ * CorporationSheet
+ * FacWarStats
+ * IndustryJobs
+ * KillLog
+ * MarketOrders
+ * Medals
+ * MemberMedals
+ * MemberSecurity
+ * MemberSecurityLog
+ * MemberTracking
+ * Standings
+ * OutpostList
+ * OutpostServiceDetail
+ * StarbaseDetail
+ * StarbaseList
+ * Shareholders
+ * Titles
+ * WalletJournal
+ * WalletTransactions
+* eve
+ * **AllianceList**
+ * CertificateTree
+ * **CharacterID**
+ * **CharacterInfo**
+ * **CharacterName**
+ * ConquerableStationList
+ * ErrorList
+ * FacWarStats
+ * FacWarTopStats
+ * RefTypes
+ * SkillTree
+* **map**
+ * **FacWarSystems**
+ * **Jumps**
+ * **Kills**
+ * **Sovereignty**
+* server
+ * ServerStatus
+
+(If you want to use the api tree for other purposes, you can copy a blank version from [[EVEAPITree]].)
