@@ -25,3 +25,46 @@
  * UpcomingCalendarEvents
  * WalletJournal
  * WalletTransactions
+* corp
+ * AccountBalance
+ * AssetList
+ * ContactList
+ * ContainerLog
+ * CorporationSheet
+ * FacWarStats
+ * IndustryJobs
+ * KillLog
+ * MarketOrders
+ * Medals
+ * MemberMedals
+ * MemberSecurity
+ * MemberSecurityLog
+ * MemberTracking
+ * Standings
+ * OutpostList
+ * OutpostServiceDetail
+ * StarbaseDetail
+ * StarbaseList
+ * Shareholders
+ * Titles
+ * WalletJournal
+ * WalletTransactions
+* eve
+ * AllianceList
+ * CertificateTree
+ * CharacterID
+ * CharacterInfo
+ * CharacterName
+ * ConquerableStationList
+ * ErrorList
+ * FacWarStats
+ * FacWarTopStats
+ * RefTypes
+ * SkillTree
+* map
+ * FacWarSystems
+ * Jumps
+ * Kills
+ * Sovreignity
+* server
+ * ServerStatus
