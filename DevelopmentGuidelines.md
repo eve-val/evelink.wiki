@@ -33,7 +33,7 @@ However, this decorator should only be applied to methods that can actually be u
 Tests
 -----
 
-Pull requests are likely to be denied if they don't have test coverage. EVELink uses standard `unittest` tests, which are located in the top-level `tests` directory.
+Pull requests are likely to be denied if they don't have test coverage. EVELink uses standard `unittest2` tests, which are located in the top-level `tests` directory.
 
 Tests for `evelink/foo.py` should be in `tests/test_foo.py` and so on.
 
