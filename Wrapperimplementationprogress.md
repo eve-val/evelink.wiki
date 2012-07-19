@@ -16,8 +16,8 @@
  * ContractBids
  * ContractItems
  * FacWarStats
- * IndustryJobs
- * KillLog
+ * **IndustryJobs**
+ * **KillLog**
  * MailingLists
  * MailBodies
  * MailMessages
