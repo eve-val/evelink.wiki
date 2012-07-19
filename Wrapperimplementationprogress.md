@@ -1,4 +1,4 @@
-**Bolded** items have been implemented.
+**Bolded** items have been implemented. Reference at [EVEID](http://wiki.eve-id.net/APIv2_Page_Index).
 
 ***
 
