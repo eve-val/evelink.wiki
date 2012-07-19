@@ -66,7 +66,7 @@
  * **CharacterInfo**
  * **CharacterName**
  * ConquerableStationList
- * ErrorList
+ * **ErrorList**
  * FacWarStats
  * FacWarTopStats
  * RefTypes
