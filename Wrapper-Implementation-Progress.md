@@ -27,7 +27,7 @@
  * Notifications
  * Standings
  * Research
- * SkillInTraining
+ * **SkillInTraining**
  * SkillQueue
  * UpcomingCalendarEvents
  * WalletJournal
