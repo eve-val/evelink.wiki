@@ -36,10 +36,10 @@
  * AccountBalance
  * AssetList
  * ContactList
+ * ContainerLog
  * Contracts
  * ContractBids
  * ContractItems
- * ContainerLog
  * CorporationSheet
  * FacWarStats
  * IndustryJobs
