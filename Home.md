@@ -2,6 +2,6 @@ Feel free to add information here.
 
 Developers
 ----------
-The [[DevelopmentGuidelines]] provide a quick reference for those working on EVELink.
-
-Progress on implementing the wrapper layer of access is tracked here: [[WrapperImplementationProgress]]
+ * [EVELink @ Travis-CI](http://travis-ci.org/#!/eve-val/evelink) - continuous integration builds
+ * [[DevelopmentGuidelines]] - a quick reference for those working on EVELink.
+ * [[WrapperImplementationProgress]] - which wrapper API calls are implemented and which are not
