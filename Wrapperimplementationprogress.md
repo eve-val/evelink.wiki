@@ -12,6 +12,9 @@
  * CharacterSheet
  * ContactList
  * ContactNotifications
+ * Contracts
+ * ContractBids
+ * ContractItems
  * FacWarStats
  * IndustryJobs
  * KillLog
@@ -33,6 +36,9 @@
  * AccountBalance
  * AssetList
  * ContactList
+ * Contracts
+ * ContractBids
+ * ContractItems
  * ContainerLog
  * CorporationSheet
  * FacWarStats
