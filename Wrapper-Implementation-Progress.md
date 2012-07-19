@@ -18,8 +18,8 @@
  * FacWarStats
  * **IndustryJobs**
  * **KillLog**
- * MailingLists
  * MailBodies
+ * MailingLists
  * MailMessages
  * **MarketOrders**
  * Medals
