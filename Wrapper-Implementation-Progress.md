@@ -20,7 +20,7 @@
  * **KillLog**
  * MailBodies
  * MailingLists
- * MailMessages
+ * **MailMessages**
  * **MarketOrders**
  * Medals
  * NotificationTexts
@@ -30,7 +30,7 @@
  * **SkillInTraining**
  * SkillQueue
  * UpcomingCalendarEvents
- * WalletJournal
+ * **WalletJournal**
  * WalletTransactions
 * corp
  * AccountBalance
