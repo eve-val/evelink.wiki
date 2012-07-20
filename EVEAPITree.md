@@ -1,5 +1,6 @@
 * account
  * AccountStatus
+ * APIKeyInfo
  * Characters
 * char
  * AccountBalance
