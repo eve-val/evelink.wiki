@@ -43,7 +43,7 @@
  * ContractItems
  * CorporationSheet
  * FacWarStats
- * IndustryJobs
+ * **IndustryJobs**
  * KillLog
  * MarketOrders
  * Medals
