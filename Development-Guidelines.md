@@ -1,5 +1,10 @@
 Some quick notes to keep in mind when writing new code for EVELink:
 
+Consistency
+-----------
+
+Above all else, aim for consistency with existing code. If it's your first time adding code to EVELink, take a couple of minutes to familiarize yourself with the rest of the library and how it's laid out.
+
 Raw Access Methods
 --------------------
 
