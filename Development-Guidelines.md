@@ -38,3 +38,8 @@ Pull requests are likely to be denied if they don't have test coverage. EVELink 
 Tests for `evelink/foo.py` should be in `tests/test_foo.py` and so on.
 
 EVELink uses [`mock`](http://www.voidspace.org.uk/python/mock/) for mocking.
+
+Minimal diffs
+-------------
+
+When submitting pull requests, please only submit the changes that are actually relevant for that pull request. Avoid including random formatting changes to unrelated portions of the code.
