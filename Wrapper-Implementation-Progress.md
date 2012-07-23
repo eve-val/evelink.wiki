@@ -2,10 +2,10 @@
 
 ***
 
-* account
- * AccountStatus
- * APIKeyInfo
- * Characters
+* **account**
+ * **AccountStatus**
+ * **APIKeyInfo**
+ * **Characters**
 * char
  * **AccountBalance**
  * AssetList
@@ -34,8 +34,8 @@
  * **WalletJournal**
  * WalletTransactions
 * corp
- * AccountBalance
- * AssetList
+ * **AccountBalance**
+ * **AssetList**
  * ContactList
  * ContainerLog
  * Contracts
