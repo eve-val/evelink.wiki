@@ -5,6 +5,13 @@ Consistency
 
 Above all else, aim for consistency with existing code. If it's your first time adding code to EVELink, take a couple of minutes to familiarize yourself with the rest of the library and how it's laid out.
 
+For example, here are some things that should remain consistent throughout the wrapper layer code:
+
+* Dictionary keys referring to integers that are references to other things always end in `id` (`location_id`, etc).
+* "corporation" and "character" are always shortened to `corp` and `char` respectively in dictionary keys.
+
+(This is not at all an exhaustive list. Worst case, write some code and then ask for someone else to review it.)
+
 Dependencies
 ------------
 
