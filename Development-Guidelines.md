@@ -5,6 +5,11 @@ Consistency
 
 Above all else, aim for consistency with existing code. If it's your first time adding code to EVELink, take a couple of minutes to familiarize yourself with the rest of the library and how it's laid out.
 
+Dependencies
+------------
+
+EVELink is intentionally designed to have no external dependencies required for library usage. The dependencies specified in `requirements.txt` are for *testing only*. As such, you should take care to not introduce any code outside of the `tests` directory that uses functions from those dependencies.
+
 Raw Access Methods
 --------------------
 
