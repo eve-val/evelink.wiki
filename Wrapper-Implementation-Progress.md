@@ -29,7 +29,7 @@
  * Standings
  * Research
  * **SkillInTraining**
- * SkillQueue
+ * **SkillQueue**
  * UpcomingCalendarEvents
  * **WalletJournal**
  * WalletTransactions
