@@ -45,7 +45,7 @@
  * FacWarStats
  * **IndustryJobs**
  * KillLog
- * MarketOrders
+ * **MarketOrders**
  * Medals
  * MemberMedals
  * MemberSecurity
