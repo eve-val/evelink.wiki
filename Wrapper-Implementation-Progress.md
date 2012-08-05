@@ -27,7 +27,7 @@
  * NotificationTexts
  * Notifications
  * Standings
- * Research
+ * **Research**
  * **SkillInTraining**
  * **SkillQueue**
  * UpcomingCalendarEvents
