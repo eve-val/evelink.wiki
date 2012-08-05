@@ -8,7 +8,7 @@
  * **Characters**
 * char
  * **AccountBalance**
- * AssetList
+ * **AssetList**
  * CalendarEventAttendees
  * CharacterSheet
  * ContactList
