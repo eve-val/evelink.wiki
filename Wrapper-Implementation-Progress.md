@@ -10,7 +10,7 @@
  * **AccountBalance**
  * **AssetList**
  * CalendarEventAttendees
- * CharacterSheet
+ * **CharacterSheet**
  * ContactList
  * ContactNotifications
  * Contracts
