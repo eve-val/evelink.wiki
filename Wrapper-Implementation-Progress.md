@@ -19,7 +19,7 @@
  * FacWarStats
  * **IndustryJobs**
  * **KillLog**
- * MailBodies
+ * **MailBodies**
  * MailingLists
  * **MailMessages**
  * **MarketOrders**
