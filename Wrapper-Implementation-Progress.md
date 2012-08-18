@@ -13,7 +13,7 @@
  * **CharacterSheet**
  * ContactList
  * ContactNotifications
- * Contracts
+ * **Contracts**
  * ContractBids
  * ContractItems
  * FacWarStats
