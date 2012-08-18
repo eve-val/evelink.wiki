@@ -9,6 +9,7 @@ For example, here are some things that should remain consistent throughout the w
 
 * Dictionary keys referring to integers that are references to other things always end in `id` (`location_id`, etc).
 * "corporation" and "character" are always shortened to `corp` and `char` respectively in dictionary keys.
+* Function names do not end in `_list`. For instance, the wrapper for `eve/ErrorList` is named `errors`.
 
 (This is not at all an exhaustive list. Worst case, write some code and then ask for someone else to review it.)
 
