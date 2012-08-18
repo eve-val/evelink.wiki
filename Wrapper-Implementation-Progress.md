@@ -30,7 +30,7 @@
  * **Research**
  * **SkillInTraining**
  * **SkillQueue**
- * UpcomingCalendarEvents
+ * **UpcomingCalendarEvents**
  * **WalletJournal**
  * WalletTransactions
 * corp
