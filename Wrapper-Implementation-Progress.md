@@ -66,12 +66,12 @@
  * **CharacterID**
  * **CharacterInfo**
  * **CharacterName**
- * ConquerableStationList
+ * **ConquerableStationList**
  * **ErrorList**
  * **FacWarStats**
  * **FacWarTopStats**
- * RefTypes
- * SkillTree
+ * **RefTypes**
+ * **SkillTree**
 * **map**
  * **FacWarSystems**
  * **Jumps**
