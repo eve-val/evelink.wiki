@@ -38,7 +38,7 @@
  * **AssetList**
  * ContactList
  * ContainerLog
- * Contracts
+ * **Contracts**
  * ContractBids
  * ContractItems
  * CorporationSheet
