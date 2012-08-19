@@ -32,7 +32,7 @@
  * **SkillQueue**
  * **UpcomingCalendarEvents**
  * **WalletJournal**
- * WalletTransactions
+ * **WalletTransactions**
 * corp
  * **AccountBalance**
  * **AssetList**
