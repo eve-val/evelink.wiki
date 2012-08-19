@@ -12,7 +12,7 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
 * char
  * **AccountBalance**
  * **AssetList**
- * CalendarEventAttendees
+ * **CalendarEventAttendees**
  * **CharacterSheet**
  * ContactList
  * ContactNotifications
