@@ -58,11 +58,11 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * OutpostList
  * OutpostServiceDetail
  * StarbaseDetail
- * StarbaseList
+ * **StarbaseList**
  * **Shareholders**
  * Titles
  * WalletJournal
- * WalletTransactions
+ * **WalletTransactions**
 * eve
  * **AllianceList**
  * CertificateTree
