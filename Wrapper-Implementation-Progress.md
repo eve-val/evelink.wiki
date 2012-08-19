@@ -45,9 +45,9 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * ContractBids
  * ContractItems
  * CorporationSheet
- * FacWarStats
+ * **FacWarStats**
  * **IndustryJobs**
- * KillLog
+ * **KillLog**
  * **MarketOrders**
  * Medals
  * MemberMedals
@@ -59,7 +59,7 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * OutpostServiceDetail
  * StarbaseDetail
  * StarbaseList
- * Shareholders
+ * **Shareholders**
  * Titles
  * WalletJournal
  * WalletTransactions
