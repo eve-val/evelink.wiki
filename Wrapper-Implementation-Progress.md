@@ -1,5 +1,8 @@
 **Bolded** items have been implemented. Reference at [EVEID](http://wiki.eve-id.net/APIv2_Page_Index).
 
+This is just for a quick overview; actual progress is tracked here:
+https://github.com/eve-val/evelink/issues?milestone=1&state=open
+
 ***
 
 * **account**
