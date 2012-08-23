@@ -14,11 +14,11 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * **AssetList**
  * **CalendarEventAttendees**
  * **CharacterSheet**
- * ContactList
+ * **ContactList**
  * ContactNotifications
  * **Contracts**
  * ContractBids
- * ContractItems
+ * **ContractItems**
  * FacWarStats
  * **IndustryJobs**
  * **KillLog**
@@ -39,11 +39,11 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
 * corp
  * **AccountBalance**
  * **AssetList**
- * ContactList
+ * **ContactList**
  * ContainerLog
  * **Contracts**
  * ContractBids
- * ContractItems
+ * **ContractItems**
  * CorporationSheet
  * **FacWarStats**
  * **IndustryJobs**
@@ -51,17 +51,17 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * **MarketOrders**
  * Medals
  * MemberMedals
- * MemberSecurity
- * MemberSecurityLog
- * MemberTracking
- * Standings
- * OutpostList
- * OutpostServiceDetail
- * StarbaseDetail
+ * **MemberSecurity**
+ * **MemberSecurityLog**
+ * **MemberTracking**
+ * **Standings**
+ * **OutpostList**
+ * **OutpostServiceDetail**
+ * **StarbaseDetail**
  * **StarbaseList**
  * **Shareholders**
- * Titles
- * WalletJournal
+ * **Titles**
+ * **WalletJournal**
  * **WalletTransactions**
 * eve
  * **AllianceList**
