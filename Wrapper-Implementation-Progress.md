@@ -17,7 +17,7 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * **ContactList**
  * ContactNotifications
  * **Contracts**
- * ContractBids
+ * **ContractBids**
  * **ContractItems**
  * FacWarStats
  * **IndustryJobs**
@@ -42,7 +42,7 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * **ContactList**
  * ContainerLog
  * **Contracts**
- * ContractBids
+ * **ContractBids**
  * **ContractItems**
  * CorporationSheet
  * **FacWarStats**
