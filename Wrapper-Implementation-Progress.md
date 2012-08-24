@@ -9,48 +9,48 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * **AccountStatus**
  * **APIKeyInfo**
  * **Characters**
-* char
+* **char**
  * **AccountBalance**
  * **AssetList**
  * **CalendarEventAttendees**
  * **CharacterSheet**
  * **ContactList**
- * ContactNotifications
+ * **ContactNotifications**
  * **Contracts**
  * **ContractBids**
  * **ContractItems**
- * FacWarStats
+ * **FacWarStats**
  * **IndustryJobs**
  * **KillLog**
  * **MailBodies**
- * MailingLists
+ * **MailingLists**
  * **MailMessages**
  * **MarketOrders**
- * Medals
- * NotificationTexts
- * Notifications
- * Standings
+ * **Medals**
+ * **NotificationTexts**
+ * **Notifications**
+ * **Standings**
  * **Research**
  * **SkillInTraining**
  * **SkillQueue**
  * **UpcomingCalendarEvents**
  * **WalletJournal**
  * **WalletTransactions**
-* corp
+* **corp**
  * **AccountBalance**
  * **AssetList**
  * **ContactList**
- * ContainerLog
+ * **ContainerLog**
  * **Contracts**
  * **ContractBids**
  * **ContractItems**
- * CorporationSheet
+ * **CorporationSheet**
  * **FacWarStats**
  * **IndustryJobs**
  * **KillLog**
  * **MarketOrders**
- * Medals
- * MemberMedals
+ * **Medals**
+ * **MemberMedals**
  * **MemberSecurity**
  * **MemberSecurityLog**
  * **MemberTracking**
@@ -63,9 +63,9 @@ https://github.com/eve-val/evelink/issues?milestone=1&state=open
  * **Titles**
  * **WalletJournal**
  * **WalletTransactions**
-* eve
+* **eve**
  * **AllianceList**
- * CertificateTree
+ * **CertificateTree**
  * **CharacterID**
  * **CharacterInfo**
  * **CharacterName**
