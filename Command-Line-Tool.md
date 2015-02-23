@@ -39,7 +39,7 @@ You can also use the tool to make queries against the XML API directly, if you w
 
 If you want to talk to a different API endpoint than the default (e.g. if you want to use the API for Singularity), you can specify a different endpoint base:
 
-    $ bin/evelink --base=api.testeveonline.com eve.EVE.character_id_from_name Aaeriele
+    $ bin/evelink --base=api.testeveonline.com  ...
 
 ## Configuration files
 
