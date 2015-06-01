@@ -15,6 +15,7 @@
  * FacWarStats
  * IndustryJobs
  * KillLog
+ * KillMails
  * MailBodies
  * MailingLists
  * MailMessages
@@ -41,6 +42,7 @@
  * FacWarStats
  * IndustryJobs
  * KillLog
+ * KillMails
  * MarketOrders
  * Medals
  * MemberMedals
