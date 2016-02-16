@@ -28,7 +28,7 @@ Results from `API.get` are in the form of [`ElementTree.Element`](http://docs.py
 Wrapper Access Functions
 ------------------------
 
-One file and one class per top-level segment of the API path ([list of API functions](http://wiki.eveonline.com/en/wiki/EVE_API_Functions)). In general, the file corresponding to `/foo/*.xml.asp` should be of the format `evelink/foo.py` and the class should be `Foo`.
+One file and one class per top-level segment of the API path ([list of API functions](https://eveonline-third-party-documentation.readthedocs.org/en/latest/xmlapi/endpoints/)). In general, the file corresponding to `/foo/*.xml.asp` should be of the format `evelink/foo.py` and the class should be `Foo`.
 
 One method per API path. The exception to this is that reasonable helper methods are okay - for instance, single-item helpers for normally multi-item calls.
 
